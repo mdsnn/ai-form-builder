@@ -1,0 +1,59 @@
+.titleBlock { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.titleInput {
+  font-size: 22px; font-weight: 800; border: none; background: transparent;
+  outline: none; color: var(--text); letter-spacing: -0.4px; width: 100%;
+  border-bottom: 2px solid transparent; transition: border-color 0.2s;
+}
+.titleInput:focus { border-bottom-color: var(--accent); }
+.descInput {
+  font-size: 13px; border: none; background: transparent;
+  outline: none; color: var(--muted); width: 100%;
+}
+.descInput:focus { color: var(--text); }
+
+.headerRight { display: flex; gap: 8px; align-items: center; flex-shrink: 0; margin-left: 16px; }
+.newBtn {
+  padding: 9px 16px; background: transparent; border: 1px solid var(--border);
+  border-radius: 9px; color: var(--muted); font-size: 13px; cursor: pointer;
+  white-space: nowrap;
+}
+.newBtn:hover { border-color: var(--accent); color: var(--accent); }
+
+.tabs {
+  display: flex; gap: 4px; margin-bottom: 20px;
+  background: var(--surface); border: 1px solid var(--border);
+  padding: 4px; border-radius: 10px; width: fit-content;
+}
+.tab {
+  padding: 7px 18px; border: none; border-radius: 8px;
+  font-size: 13px; font-weight: 500; cursor: pointer;
+  background: transparent; color: var(--muted); transition: all 0.15s;
+}
+.tab.active { background: var(--accent); color: #fff; }
+
+.buildArea { display: flex; gap: 24px; }
+.leftCol   { flex: 1; max-width: 700px; }
+
+.aiErr {
+  background: var(--red-bg); border: 1px solid #fca5a5;
+  border-radius: 8px; padding: 10px 14px;
+  color: var(--red); font-size: 13px; margin-bottom: 12px;
+}
+
+.fieldsHeader {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 10px;
+}
+.fieldCount  { font-size: 13px; color: var(--muted); font-weight: 500; }
+.addFieldBtn {
+  padding: 7px 16px; background: var(--accent); border: none;
+  border-radius: 8px; color: #fff; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.addFieldBtn:hover { background: var(--accent-h); }
+
+.emptyFields {
+  text-align: center; padding: 48px 24px;
+  border: 2px dashed var(--border); border-radius: 12px;
+  color: var(--muted); font-size: 13px;
+}
+.emptyIcon { font-size: 36px; margin-bottom: 10px; }
